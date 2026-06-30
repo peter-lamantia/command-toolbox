@@ -49,6 +49,8 @@ To connect:
 psql -h localhost -p 5432 -U postgres
 ```
 
+The connection string is `postgresql://postgres@localhost:5432/postgres`.
+
 ## HTTP serve local dir
 
 In the directory you want to serve files from:
