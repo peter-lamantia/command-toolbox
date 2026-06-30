@@ -49,7 +49,7 @@ To connect:
 psql -h localhost -p 5432 -U postgres
 ```
 
-The connection string is `postgresql://postgres@localhost:5432/postgres`.
+The connection string is `postgresql://postgres@localhost:5432/postgres`, or `postgresql://postgres@host.docker.internal:5432/postgres`.
 
 ## HTTP serve local dir
 
